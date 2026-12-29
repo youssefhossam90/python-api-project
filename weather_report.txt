@@ -1,0 +1,8 @@
+
+--- Weather Report ---
+City: Cairo, EG
+Temperature: 14.42 °C
+Feels like: 13.25 °C
+Humidity: 51%
+Conditions: few clouds
+----------------------
